@@ -1,0 +1,9 @@
+.env
+.vscode
+__pycache__/
+*.pyc
+*.pyo   
+venv/
+.streamlit/*
+!.streamlit/config.toml
+dist/
